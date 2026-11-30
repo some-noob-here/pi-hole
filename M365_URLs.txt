@@ -65,6 +65,7 @@
 *.verisign.net
 *.virtualearth.net
 *.wns.windows.com
+*.windowsupdate.com
 *.yammer.com
 *.yammerusercontent.com
 *cdn.onenote.net
